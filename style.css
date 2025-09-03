@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  margin: 0;
+  background: #fff8e1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  user-select: none;
+}
+
+h1 {
+  color: #ff6f00;
+  margin-bottom: 40px;
+}
+
+.buttons {
+  display: flex;
+  gap: 40px;
+}
+
+button {
+  padding: 16px 36px;
+  font-size: 22px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+  transition: background-color 0.3s ease;
+}
+
+#evet-btn {
+  background-color: #ff9800;
+  color: white;
+  box-shadow: 0 6px 12px rgba(255, 152, 0, 0.5);
+}
+
+#evet-btn:hover {
+  background-color: #e68a00;
+}
+
+#hayir-btn {
+  background-color: #c62828;
+  color: white;
+  position: fixed; /* Böylece kaçabilir */
+  left: calc(50% + 80px);
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0 6px 12px rgba(198, 40, 40, 0.5);
+}
+
+#mesaj {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 28px;
+  color: #ff6f00;
+  display: none;
+  user-select: none;
+  z-index: 1000;
+}
+
+.heart {
+  position: fixed;
+  pointer-events: none;
+  user-select: none;
+  font-size: 20px;
+  opacity: 0.9;
+  transition: all 1s ease-out;
+  z-index: 999;
+}
